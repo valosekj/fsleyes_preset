@@ -72,7 +72,7 @@ conversion_dict = {
     '_perf_': '-dr 0 20',		# perfusion
     '.*zstat.*': '-cm red-yellow -nc blue-lightblue -un',	    # FEAT activation (-un - use negative colormap)
     '_bin.nii(.gz)*': '-cm blue -a 50',		# Binarized mask
-    '.*mask.*': '-cm blue -a 50',		# Binarized mask
+    r'mask(?:[-_]manual)?\.nii(?:\.gz)?$': '-cm blue -a 50',  # Binarized mask
     '.*brain.nii(.gz)*': '-cm blue -a 50',			# Brain mask (FSL BET output)
     'fdt_paths.nii.gz': '-cm red-yellow'
 }
